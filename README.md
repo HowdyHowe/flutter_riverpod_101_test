@@ -1,3 +1,3 @@
-# learnriverpod
+# Riverpod Learning Material
 
-A new Flutter project.
+Simple example usage of riverpod
